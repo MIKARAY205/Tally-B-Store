@@ -1,0 +1,134 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: #f8f9fa;
+    color: orangered;
+    line-height: 1, 6;
+    background-color: orange;
+}
+nav {
+    background: #333;
+    padding: 15px 20px;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: yellow;
+}
+
+.section.about {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    background: #fff;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px;
+    color: rgba(0, 0, 0, 0.1);
+}
+
+.about-content img {
+    max-width: 350px;
+    border-radius: 12px;
+    object-fit: cover;
+    box-shadow: 0 2px 8px;
+    color: rgba(0,0,0,0.2);
+}
+.about-content h1 {
+    font-size: 1rem;
+    margin-bottom: 15px;
+    color: #333;
+}
+.about-content p{
+    font-size: 1rem;
+    color: #555;
+    text-align: justify;
+}
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+    background-color: #f8f9fa;
+    color: #333;
+    padding: 20px;
+}
+h1,h2 {
+    color: #004080;
+    font-weight: bold;
+}
+h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+h2 {
+    font-size: 22px;
+    margin-top: 30px;
+    margin-bottom: 10px;
+}
+p {
+    margin-bottom: 15px;
+    text-align: justify;
+}
+.container {
+    max-width: 900px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    box-shadow: 0,0,10px;
+    color:lightblue;
+}
+h3,h4 {
+    color: #004080;
+    font-weight: bold;
+}
+h3 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+h4 {
+    font-size: 22px;
+    margin-top: 30px;
+    margin-bottom: 10px;
+}
+p {
+    margin-bottom: 15px;
+    text-align: justify;
+}
+.container {
+    max-width: 900px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    box-shadow: 0,0,10px;
+    color:lightblue;
+}
+ul {
+    list-style-type: square;
+    margin-left: 20px;
+    padding-left: 10px;
+}
+li {
+    margin-bottom: 8px;
+}
